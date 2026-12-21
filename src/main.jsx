@@ -31,7 +31,7 @@ function App() {
   const projectDialog = useRef(null);
   const slides = [{ title: c.name, text: c.intro }, ...(c.projects || []).map(p => ({ title: p.title, text: `${p.category} · ${p.description}` })), { title: 'Let’s connect', text: `${c.role} · ${c.location}` }];
   const alternate = new URLSearchParams(location.search).get('portrait') === '2';
-  const portrait = safeUrl(alternate ? c.alternatePortrait : c.portrait, true) || './assets/portrait.svg';
+  const portrait = safeUrl(alternate ? c.alternatePortrait : c.portrait, true);
   const sections = [['about', 'The Pilot'], ['services', 'Services'], ['work', 'Projects'], ['journey', 'How I Work'], ['moments', 'Community'], ['contact', 'Connect']];
 
   useEffect(() => {

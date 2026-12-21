@@ -2,12 +2,12 @@
 window.PORTFOLIO = {
   name: 'Ankesh Kumar',
   firstName: 'Ankesh Kumar',
-  role: 'Full-Stack Developer | AI/ML & Generative AI Enthusiast',
+  role: 'Full-Stack Developer | AI/ML Engineer',
   intro: 'I am a B.Tech student passionate about Full-Stack Development and Artificial Intelligence. I build intelligent web applications using modern frontend and backend technologies, machine learning, large language models, and Retrieval-Augmented Generation. I enjoy developing practical solutions that combine software engineering with AI.',
   location: 'Kurukshetra, India',
   email: '',
   accent: '#ed2444',
-  portrait: new URL('./assets/WhatsApp Image 2026-12-21 at 21.09.44.jpeg', import.meta.url).href,
+  portrait: new URL('./assets/WhatsApp Image 2026-12-21 at 21.35.30.jpeg', import.meta.url).href,
   alternatePortrait: '',
   links: {
     whatsapp: '',

@@ -2,12 +2,12 @@
 window.PORTFOLIO = {
   name: 'Ankesh Kumar',
   firstName: 'Ankesh Kumar',
-  role: 'Full-Stack Developer | AI/ML Enthusiast',
-  intro: 'I am a B.Tech student and aspiring Full-Stack Developer with an interest in Artificial Intelligence and Machine Learning. I enjoy building practical web applications, exploring intelligent systems and solving programming problems.',
+  role: 'Full-Stack Developer | AI/ML & Generative AI Enthusiast',
+  intro: 'I am a B.Tech student passionate about Full-Stack Development and Artificial Intelligence. I build intelligent web applications using modern frontend and backend technologies, machine learning, large language models, and Retrieval-Augmented Generation. I enjoy developing practical solutions that combine software engineering with AI.',
   location: 'Kurukshetra, India',
   email: '',
   accent: '#ed2444',
-  portrait: new URL('./assets/portrait.svg', import.meta.url).href,
+  portrait: new URL('./assets/WhatsApp Image 2026-12-21 at 21.09.44.jpeg', import.meta.url).href,
   alternatePortrait: '',
   links: {
     whatsapp: '',
@@ -16,7 +16,7 @@ window.PORTFOLIO = {
     github: 'https://github.com/Ankesh454'
   },
   resume: '',
-  about: 'I am a 4th-year B.Tech student at Kurukshetra University and an aspiring Full-Stack Developer with a deep interest in Artificial Intelligence and Machine Learning. I enjoy architecting robust web applications, exploring intelligent algorithms, and solving challenging programming problems with clean, scalable code.',
+  about: 'I am a 4th-year B.Tech student at Kurukshetra University focused on Full-Stack Development, Machine Learning, and Generative AI. I build full-stack web applications, AI-powered tools, and computer vision systems, with hands-on experience designing RAG-based research assistants, transformer-based embedding pipelines, REST APIs, modular backend services, and authenticated document management systems.',
   services: [
     {
       title: 'Full-Stack Web Development',
@@ -36,6 +36,41 @@ window.PORTFOLIO = {
     }
   ],
   projects: [
+    {
+      title: 'ResearchPILOT',
+      category: 'Generative AI / Full-Stack Application',
+      description: 'An intelligent research assistant that enables users to interact with PDF documents using Retrieval-Augmented Generation, semantic search, and large language models.',
+      modalDescription: 'An AI-powered research and document intelligence platform that combines transformer-based embeddings, semantic retrieval, and large language models to help users explore, summarize, and interact with research papers and PDF documents.',
+      stack: [
+        'React.js',
+        'Node.js',
+        'Express.js',
+        'Python',
+        'FastAPI',
+        'PyTorch',
+        'Sentence Transformers',
+        'ChromaDB',
+        'MongoDB Atlas',
+        'Cloudinary',
+        'OpenRouter',
+        'RAG',
+        'JWT'
+      ],
+      features: [
+        'Context-aware document question answering using RAG.',
+        'Semantic similarity search with 384-dimensional text embeddings.',
+        'Automated PDF extraction, text chunking, and vector indexing.',
+        'Transformer-based embeddings using all-MiniLM-L6-v2.',
+        'Modular architecture with an Express backend and independent FastAPI AI service.',
+        'LLM-based document summarization and source-aware responses.',
+        'JWT authentication with HTTP-only cookies and user-specific document access.',
+        'Cloud-based PDF storage and persistent vector storage.'
+      ],
+      demo: 'https://frontend-two-pink-64.vercel.app/',
+      github: 'https://github.com/Ankesh454/research-pilot',
+      accent: '#7c8cff',
+      gradient: 'radial-gradient(ellipse at 100% 0%, rgba(99, 102, 241, 0.36), transparent 65%), radial-gradient(ellipse at 0% 100%, rgba(124, 58, 237, 0.22), transparent 60%), linear-gradient(135deg, #12152b, #101018)'
+    },
     {
       title: 'Samarpan Foundation NGO',
       category: 'Full-Stack Web Application',
@@ -97,15 +132,67 @@ window.PORTFOLIO = {
       accent: '#e52b48'
     }
   ],
+  skillCategories: [
+    {
+      category: 'Programming Languages',
+      items: ['JavaScript', 'Python', 'C++', 'Data Structures & Algorithms (DSA)']
+    },
+    {
+      category: 'Frontend Development',
+      items: ['HTML5', 'CSS3', 'React.js', 'Tailwind CSS', 'Responsive Web Design']
+    },
+    {
+      category: 'Backend Development',
+      items: ['Node.js', 'Express.js', 'FastAPI', 'REST APIs', 'Authentication & Authorization']
+    },
+    {
+      category: 'Artificial Intelligence & Machine Learning',
+      items: ['Machine Learning', 'Deep Learning', 'PyTorch', 'Computer Vision', 'Natural Language Processing']
+    },
+    {
+      category: 'Generative AI & LLMs',
+      items: [
+        'Large Language Models',
+        'Transformer Architecture',
+        'Retrieval-Augmented Generation',
+        'Sentence Transformers',
+        'Text Embeddings',
+        'Semantic Search',
+        'Prompt Engineering',
+        'LLM API Integration'
+      ]
+    },
+    {
+      category: 'Databases & Cloud Storage',
+      items: ['MongoDB', 'MongoDB Atlas', 'ChromaDB', 'Qdrant', 'Vector Databases', 'Cloudinary']
+    },
+    {
+      category: 'Developer Tools & Deployment',
+      items: ['Git', 'GitHub', 'Postman', 'Vercel']
+    },
+    {
+      category: 'Application Security',
+      items: [
+        'JWT Authentication',
+        'HTTP-only Cookies',
+        'API Key Authentication',
+        'Protected API Routes',
+        'Environment Variable Management'
+      ]
+    }
+  ],
   skills: [
-    'React',
+    'React.js',
     'Node.js',
     'Express.js',
-    'MongoDB',
+    'FastAPI',
     'Python',
-    'Machine Learning',
+    'PyTorch',
+    'RAG',
+    'Sentence Transformers',
+    'ChromaDB',
+    'MongoDB Atlas',
     'JavaScript',
-    'HTML & CSS',
     'C++',
     'Data Structures & Algorithms (DSA)'
   ],

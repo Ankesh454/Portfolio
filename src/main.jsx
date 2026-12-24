@@ -32,6 +32,7 @@ function App() {
   const slides = [{ title: c.name, text: c.intro }, ...(c.projects || []).map(p => ({ title: p.title, text: `${p.category} · ${p.description}` })), { title: 'Let’s connect', text: `${c.role} · ${c.location}` }];
   const alternate = new URLSearchParams(location.search).get('portrait') === '2';
   const portrait = safeUrl(alternate ? c.alternatePortrait : c.portrait, true);
+  const openingPortrait = safeUrl(c.openingPortrait, true) || portrait;
   const sections = [['about', 'The Pilot'], ['services', 'Services'], ['work', 'Projects'], ['journey', 'How I Work'], ['moments', 'Community'], ['contact', 'Connect']];
 
   useEffect(() => {
@@ -117,7 +118,7 @@ function App() {
     <a className="skip" href="#main">Skip to content</a><div id="cursor" aria-hidden="true" />
     <div id="opening" role="dialog" aria-label="Opening titles" hidden={stage !== 'opening'}>
       <button className="skip-intro" onClick={() => setStage('profiles')}>Skip intro</button><div className="studio">A PERSONAL PORTFOLIO</div>
-      <div className="opening-title"><h1>{c.firstName || c.name}</h1><p>THE A PORTFOLIO</p></div><img src={portrait} alt={`Portrait of ${c.name}`} />
+      <div className="opening-title"><h1>{c.firstName || c.name}</h1><p>THE A PORTFOLIO</p></div><img src={openingPortrait} alt={`Portrait of ${c.name}`} />
       <button className="play-start primary" onClick={() => setStage('profiles')}>▶ PLAY</button>
     </div>
     <div id="profiles" role="dialog" aria-label="Choose your view" hidden={stage !== 'profiles'}>

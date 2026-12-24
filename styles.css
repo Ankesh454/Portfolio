@@ -22,3 +22,13 @@ dialog#project-dialog .close{position:sticky;float:right;top:-24px;right:-16px;m
 @media(max-width:1100px){.floating-chip{right:3%;bottom:8%;max-width:210px}}
 @media(max-width:900px){.hero-art{inset:80px 0 0 52%}.hero-art img{height:min(70svh,520px)}}
 
+/* Intro elements rise into view in the requested order. */
+.opening-title{animation:none}
+.opening-title h1,.opening-title p,#opening>img,.play-start{opacity:0;transform:translateY(42px);filter:blur(8px)}
+.opening-title h1{animation:intro-rise .72s cubic-bezier(.2,.75,.25,1) .12s both}
+.opening-title p{animation:intro-rise .68s cubic-bezier(.2,.75,.25,1) .78s both}
+#opening>img{animation:intro-rise .78s cubic-bezier(.2,.75,.25,1) 1.38s both}
+.play-start{animation:intro-rise .68s cubic-bezier(.2,.75,.25,1) 2.08s both}
+@keyframes intro-rise{to{opacity:1;transform:translateY(0);filter:none}}
+@media(prefers-reduced-motion:reduce){.opening-title h1,.opening-title p,#opening>img,.play-start{opacity:1;transform:none;filter:none}}
+

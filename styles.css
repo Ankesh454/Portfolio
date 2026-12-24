@@ -31,4 +31,5 @@ dialog#project-dialog .close{position:sticky;float:right;top:-24px;right:-16px;m
 .play-start{animation:intro-rise .68s cubic-bezier(.2,.75,.25,1) 2.08s both}
 @keyframes intro-rise{to{opacity:1;transform:translateY(0);filter:none}}
 @media(prefers-reduced-motion:reduce){.opening-title h1,.opening-title p,#opening>img,.play-start{opacity:1;transform:none;filter:none}}
+.hero-art img,.portrait-frame{border:0;}
 

@@ -32,4 +32,12 @@ dialog#project-dialog .close{position:sticky;float:right;top:-24px;right:-16px;m
 @keyframes intro-rise{to{opacity:1;transform:translateY(0);filter:none}}
 @media(prefers-reduced-motion:reduce){.opening-title h1,.opening-title p,#opening>img,.play-start{opacity:1;transform:none;filter:none}}
 .hero-art img,.portrait-frame{border:0;}
+.hero-art{left:47%;right:4%;justify-content:center}
+@media(min-width:651px){.hero-art{transform:translateY(-8svh)}}
+.resume-skill-list{height:auto;align-content:flex-start;gap:8px 12px}
+@media(max-width:650px){
+  .hero-art{inset:76px 0 auto;height:42svh;padding-inline:0;justify-content:center}
+  .hero-art img{height:42svh;max-height:42svh;width:auto;max-width:86vw;margin-inline:auto;object-position:center top}
+  .hero-copy{padding-top:calc(42svh + 76px)}
+}
 

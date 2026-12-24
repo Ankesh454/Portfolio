@@ -7,7 +7,7 @@ window.PORTFOLIO = {
   location: 'Kurukshetra, India',
   email: '',
   accent: '#ed2444',
-  portrait: new URL('./assets/ankesh-transparent.jng', import.meta.url).href,
+  portrait: new URL('./assets/ankesh-profile.png', import.meta.url).href,
   openingPortrait: new URL('./assets/portrait.svg', import.meta.url).href,
   alternatePortrait: '',
   links: {

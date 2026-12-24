@@ -117,7 +117,7 @@ function App() {
   return <>
     <a className="skip" href="#main">Skip to content</a><div id="cursor" aria-hidden="true" />
     <div id="opening" role="dialog" aria-label="Opening titles" hidden={stage !== 'opening'}>
-      <button className="skip-intro" onClick={() => setStage('profiles')}>Skip intro</button><div className="studio">A PERSONAL PORTFOLIO</div>
+      <button className="skip-intro" onClick={() => setStage('profiles')}>Skip intro</button>
       <div className="opening-title"><h1>{c.firstName || c.name}</h1><p>THE A PORTFOLIO</p></div><img src={openingPortrait} alt={`Portrait of ${c.name}`} />
       <button className="play-start primary" onClick={() => setStage('profiles')}>▶ PLAY</button>
     </div>
